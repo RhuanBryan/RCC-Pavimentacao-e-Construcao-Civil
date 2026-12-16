@@ -66,14 +66,17 @@ header nav a:hover {
 /* HERO */
 .hero {
     height: 100vh;
-    background: #ffffff;
+    background-image: url(imagens/imagem_background_oficial.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 40px;
-    color: #222;
+    color: #f5a402;
 }
 
 .hero h1 {
@@ -85,12 +88,12 @@ header nav a:hover {
 
 .hero p {
     font-size: 1.2rem;
-    color: #555;
+    color: #f5a402;
     margin-bottom: 25px;
 }
 
 .btn-primary {
-    background: #102c12;
+    background: #6d4900;
     color: #fff;
     padding: 12px 30px;
     border-radius: 8px;
@@ -100,7 +103,7 @@ header nav a:hover {
 }
 
 .btn-primary:hover {
-    background: #256428;
+    background: #916000;
     transform: scale(1.03);
 }
 
